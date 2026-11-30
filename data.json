@@ -1,111 +1,145 @@
 {
-    "atualizado":  "28/11/2026 08:00",
-    "periodo":  "Últimos 7 dias (21 a 28/11)",
-    "ml":  {
-               "vendas_brutas":  161,
-               "vendas":  4,
-               "unidades":  10,
-               "visitas":  239,
-               "visitas_ant":  113,
-               "conversao":  1.7,
-               "intencao":  8,
-               "cancelamentos":  0,
-               "anuncios":  256,
-               "reputacao":  "Amarelo",
-               "alerta_reputacao":  "Ainda sem o verde: envios incorretos 16,66% (2 de 12), limite 13%. Faltam 4 envios corretos para voltar ao verde.",
-               "envios_incorretos":  16.66,
-               "envios_limite":  13,
-               "reclamacoes":  0,
-               "reclamacoes_limite":  2,
-               "canceladas":  0,
-               "canceladas_limite":  2.5,
-               "top":  [
-                           {
-                               "nome":  "Kit 5 Pulseiras Pretas",
-                               "vendas":  2,
-                               "valor":  113,
-                               "conversao":  10
-                           },
-                           {
-                               "nome":  "Pulseira Zé Pilintra Tricolor",
-                               "vendas":  1,
-                               "valor":  24,
-                               "conversao":  8.3
-                           },
-                           {
-                               "nome":  "Kit 6 Pulseiras (3 vermelhas e 3 pretas)",
-                               "vendas":  1,
-                               "valor":  23,
-                               "conversao":  50
-                           }
-                       ],
-               "anuncios_pulseira":  109
-           },
-    "shopee":  {
-                   "vendas_brutas":  0,
-                   "pedidos":  0,
-                   "produtos_ativos":  56,
-                   "obs":  "Nenhum pedido. 56 produtos ativos."
-               },
-    "envios":  [
-                   {
-                       "data":  "30/11",
-                       "plataforma":  "Mercado Livre",
-                       "item":  "3x Pulseira Zé Pilintra Tricolor",
-                       "status":  "Etiqueta fica pronta em 30/11 (segunda): imprimir e postar na agência",
-                       "urgente":  false
-                   }
-               ],
-    "tarefas":  [
-                    {
-                        "id":  "t0",
-                        "texto":  "Entrar na Central de vendedores do ML e fazer a verificação facial (o ML travou e faltam vídeos e opção Clássico de parte dos 50 anúncios novos)",
-                        "prioridade":  "alta",
-                        "icone":  "🪪"
-                    },
-                    {
-                        "id":  "t2",
-                        "texto":  "Comprar cordão rabo de rato preto 1 mm (rolo 100 m, R$9,95 — levar 2 para frete grátis)",
-                        "prioridade":  "alta",
-                        "link":  "https://www.mercadolivre.com.br/fio-de-cetim-rabo-de-rato-1mm-rolo-100m-poliester-cor-310/up/MLBU4225750631",
-                        "icone":  "🛒"
-                    },
-                    {
-                        "id":  "t12",
-                        "texto":  "Segunda (30/11): imprimir a etiqueta e postar as 3 Zé Pilintra na agência (separar antes)",
-                        "prioridade":  "alta",
-                        "icone":  "🚚"
-                    },
-                    {
-                        "id":  "t5",
-                        "texto":  "Conferir a devolução antiga (Kit 2 Zé Pilintra, pedido de 10/07)",
-                        "prioridade":  "media",
-                        "icone":  "↩️"
-                    },
-                    {
-                        "id":  "t6",
-                        "texto":  "Mandar fotos reais da pulseira branca de 2 mm para criar os anúncios",
-                        "prioridade":  "media",
-                        "icone":  "📸"
-                    },
-                    {
-                        "id":  "t7",
-                        "texto":  "Responder: escrever 'cordão 1 mm' nos anúncios atuais?",
-                        "prioridade":  "baixa",
-                        "icone":  "✏️"
-                    },
-                    {
-                        "id":  "t8",
-                        "texto":  "Depois de 30/11: subir o preço do Kit 5 no ML",
-                        "prioridade":  "baixa",
-                        "icone":  "💲"
-                    },
-                    {
-                        "id":  "t9",
-                        "texto":  "Imprimir os cartões de modo de uso (PDF A4, papel 180 g) e colocar em cada pedido",
-                        "prioridade":  "media",
-                        "icone":  "🖨️"
-                    }
-                ],
-    "meta_semana":  200
+  "atualizado": "30/11/2026 00:20",
+  "periodo": "Últimos 7 dias (24 a 30/11)",
+  "ml": {
+    "vendas_brutas": 141,
+    "vendas": 6,
+    "unidades": 9,
+    "visitas": 250,
+    "visitas_ant": 124,
+    "conversao": 2.4,
+    "intencao": 8,
+    "cancelamentos": 0,
+    "anuncios": 256,
+    "reputacao": "Verde",
+    "alerta_reputacao": "Voltou ao verde, mas perto do limite: envios incorretos 12,5% (2 de 16), limite 13%. Um envio atrasado tira o verde.",
+    "envios_incorretos": 12.5,
+    "envios_limite": 13,
+    "reclamacoes": 0,
+    "reclamacoes_limite": 2,
+    "canceladas": 0,
+    "canceladas_limite": 2.5,
+    "top": [
+      {
+        "nome": "Kit 5 Pulseiras Vermelhas",
+        "vendas": 1,
+        "valor": 34,
+        "conversao": 12.5
+      },
+      {
+        "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
+        "vendas": 1,
+        "valor": 33,
+        "conversao": 50
+      }
+    ],
+    "anuncios_pulseira": 109
+  },
+  "shopee": {
+    "vendas_brutas": 0,
+    "pedidos": 0,
+    "produtos_ativos": 56,
+    "obs": "Sessão da Shopee saiu: é preciso entrar de novo. Dados de 28/11."
+  },
+  "envios": [
+    {
+      "data": "30/11",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 12 Pulseiras (vermelha, preta e branca)",
+      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
+      "urgente": true
+    },
+    {
+      "data": "30/11",
+      "plataforma": "Mercado Livre",
+      "item": "3x Pulseira Zé Pilintra Tricolor",
+      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
+      "urgente": true
+    },
+    {
+      "data": "02/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 5 Pulseiras Pretas",
+      "status": "Etiqueta fica pronta em 02/12",
+      "urgente": false
+    },
+    {
+      "data": "03/12",
+      "plataforma": "Mercado Livre",
+      "item": "2x Kit 5 Pulseiras Vermelhas",
+      "status": "Etiqueta fica pronta em 03/12",
+      "urgente": false
+    },
+    {
+      "data": "04/12",
+      "plataforma": "Mercado Livre",
+      "item": "1 Pulseira Zé Pilintra Tricolor",
+      "status": "Etiqueta fica pronta em 04/12",
+      "urgente": false
+    }
+  ],
+  "tarefas": [
+    {
+      "id": "t13",
+      "texto": "Hoje até 15h: emitir a DC-e, imprimir as etiquetas e postar na agência o Kit 12 e as 3 Zé Pilintra",
+      "prioridade": "alta",
+      "icone": "🚚"
+    },
+    {
+      "id": "t0",
+      "texto": "Entrar na Central de vendedores do ML e fazer a verificação facial (o ML travou e faltam vídeos e opção Clássico de parte dos 50 anúncios novos)",
+      "prioridade": "alta",
+      "icone": "🪪"
+    },
+    {
+      "id": "t2",
+      "texto": "Comprar cordão rabo de rato preto 1 mm (rolo 100 m, R$9,95 — levar 2 para frete grátis)",
+      "prioridade": "alta",
+      "link": "https://www.mercadolivre.com.br/fio-de-cetim-rabo-de-rato-1mm-rolo-100m-poliester-cor-310/up/MLBU4225750631",
+      "icone": "🛒"
+    },
+    {
+      "id": "t14",
+      "texto": "Separar para esta semana: 1 Kit 5 Pretas (02/12), 2 Kits 5 Vermelhas (03/12) e 1 Zé Pilintra (04/12)",
+      "prioridade": "media",
+      "icone": "📦"
+    },
+    {
+      "id": "t15",
+      "texto": "Entrar de novo na Central do Vendedor da Shopee (a sessão saiu)",
+      "prioridade": "media",
+      "icone": "✅"
+    },
+    {
+      "id": "t5",
+      "texto": "Conferir a devolução antiga (Kit 2 Zé Pilintra, pedido de 10/07)",
+      "prioridade": "media",
+      "icone": "↩️"
+    },
+    {
+      "id": "t6",
+      "texto": "Mandar fotos reais da pulseira branca de 2 mm para criar os anúncios",
+      "prioridade": "media",
+      "icone": "📸"
+    },
+    {
+      "id": "t7",
+      "texto": "Responder: escrever 'cordão 1 mm' nos anúncios atuais?",
+      "prioridade": "baixa",
+      "icone": "✏️"
+    },
+    {
+      "id": "t8",
+      "texto": "Depois de 30/11: subir o preço do Kit 5 no ML",
+      "prioridade": "baixa",
+      "icone": "💲"
+    },
+    {
+      "id": "t9",
+      "texto": "Imprimir os cartões de modo de uso (PDF A4, papel 180 g) e colocar em cada pedido",
+      "prioridade": "media",
+      "icone": "🖨️"
+    }
+  ],
+  "meta_semana": 200
 }
