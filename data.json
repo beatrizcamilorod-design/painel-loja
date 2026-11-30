@@ -1,5 +1,5 @@
 {
-  "atualizado": "30/11/2026 00:20",
+  "atualizado": "30/11/2026 08:05",
   "periodo": "Últimos 7 dias (24 a 30/11)",
   "ml": {
     "vendas_brutas": 141,
@@ -10,7 +10,7 @@
     "conversao": 2.4,
     "intencao": 8,
     "cancelamentos": 0,
-    "anuncios": 256,
+    "anuncios": 266,
     "reputacao": "Verde",
     "alerta_reputacao": "Voltou ao verde, mas perto do limite: envios incorretos 12,5% (2 de 16), limite 13%. Um envio atrasado tira o verde.",
     "envios_incorretos": 12.5,
@@ -33,7 +33,7 @@
         "conversao": 50
       }
     ],
-    "anuncios_pulseira": 109
+    "anuncios_pulseira": 119
   },
   "shopee": {
     "vendas_brutas": 0,
@@ -86,17 +86,17 @@
       "icone": "🚚"
     },
     {
-      "id": "t0",
-      "texto": "Entrar na Central de vendedores do ML e fazer a verificação facial (o ML travou e faltam vídeos e opção Clássico de parte dos 50 anúncios novos)",
-      "prioridade": "alta",
-      "icone": "🪪"
-    },
-    {
       "id": "t2",
       "texto": "Comprar cordão rabo de rato preto 1 mm (rolo 100 m, R$9,95 — levar 2 para frete grátis)",
       "prioridade": "alta",
       "link": "https://www.mercadolivre.com.br/fio-de-cetim-rabo-de-rato-1mm-rolo-100m-poliester-cor-310/up/MLBU4225750631",
       "icone": "🛒"
+    },
+    {
+      "id": "t16",
+      "texto": "Conferir se os vídeos dos 10 kits novos (brancas e vermelhas+brancas) já aparecem no ML",
+      "prioridade": "baixa",
+      "icone": "✅"
     },
     {
       "id": "t14",
