@@ -1,6 +1,6 @@
 {
-  "atualizado": "30/11/2026 08:05",
-  "periodo": "Últimos 7 dias (24 a 30/11)",
+  "atualizado": "02/12/2026 08:10",
+  "periodo": "Últimos 7 dias (24 a 30/11) – as métricas do ML não carregaram em 02/12",
   "ml": {
     "vendas_brutas": 141,
     "vendas": 6,
@@ -12,8 +12,8 @@
     "cancelamentos": 0,
     "anuncios": 266,
     "reputacao": "Verde",
-    "alerta_reputacao": "Voltou ao verde, mas perto do limite: envios incorretos 12,5% (2 de 16), limite 13%. Um envio atrasado tira o verde.",
-    "envios_incorretos": 12.5,
+    "alerta_reputacao": "Perto de perder o verde: envios incorretos 11,76% (2 de 17), limite 13%. Um envio atrasado tira o verde.",
+    "envios_incorretos": 11.76,
     "envios_limite": 13,
     "reclamacoes": 0,
     "reclamacoes_limite": 2,
@@ -43,32 +43,18 @@
   },
   "envios": [
     {
-      "data": "30/11",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras (vermelha, preta e branca)",
-      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
-      "urgente": true
-    },
-    {
-      "data": "30/11",
-      "plataforma": "Mercado Livre",
-      "item": "3x Pulseira Zé Pilintra Tricolor",
-      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
-      "urgente": true
-    },
-    {
       "data": "02/12",
       "plataforma": "Mercado Livre",
       "item": "Kit 5 Pulseiras Pretas",
-      "status": "Etiqueta fica pronta em 02/12",
-      "urgente": false
+      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
+      "urgente": true
     },
     {
       "data": "03/12",
       "plataforma": "Mercado Livre",
       "item": "2x Kit 5 Pulseiras Vermelhas",
-      "status": "Etiqueta fica pronta em 03/12",
-      "urgente": false
+      "status": "Etiqueta fica pronta amanhã (03/12)",
+      "urgente": true
     },
     {
       "data": "04/12",
@@ -80,8 +66,8 @@
   ],
   "tarefas": [
     {
-      "id": "t13",
-      "texto": "Hoje até 15h: emitir a DC-e, imprimir as etiquetas e postar na agência o Kit 12 e as 3 Zé Pilintra",
+      "id": "t17",
+      "texto": "Hoje até 15h: emitir a DC-e, imprimir a etiqueta e postar na agência o Kit 5 Pretas",
       "prioridade": "alta",
       "icone": "🚚"
     },
@@ -100,7 +86,7 @@
     },
     {
       "id": "t14",
-      "texto": "Separar para esta semana: 1 Kit 5 Pretas (02/12), 2 Kits 5 Vermelhas (03/12) e 1 Zé Pilintra (04/12)",
+      "texto": "Separar: 2 Kits 5 Vermelhas (postar 03/12) e 1 Zé Pilintra (04/12)",
       "prioridade": "media",
       "icone": "📦"
     },
