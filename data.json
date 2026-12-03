@@ -1,8 +1,8 @@
 {
-  "atualizado": "02/12/2026 08:10",
-  "periodo": "Últimos 7 dias (24 a 30/11) – as métricas do ML não carregaram em 02/12",
+  "atualizado": "03/12/2026 08:10",
+  "periodo": "Últimos 7 dias (26/11 a 03/12) – só vendas brutas atualizadas; visitas e conversão são de 24 a 30/11 (métricas do ML não carregaram)",
   "ml": {
-    "vendas_brutas": 141,
+    "vendas_brutas": 232,
     "vendas": 6,
     "unidades": 9,
     "visitas": 250,
@@ -10,7 +10,7 @@
     "conversao": 2.4,
     "intencao": 8,
     "cancelamentos": 0,
-    "anuncios": 266,
+    "anuncios": 268,
     "reputacao": "Verde",
     "alerta_reputacao": "Perto de perder o verde: envios incorretos 11,76% (2 de 17), limite 13%. Um envio atrasado tira o verde.",
     "envios_incorretos": 11.76,
@@ -33,7 +33,7 @@
         "conversao": 50
       }
     ],
-    "anuncios_pulseira": 119
+    "anuncios_pulseira": 121
   },
   "shopee": {
     "vendas_brutas": 0,
@@ -43,31 +43,24 @@
   },
   "envios": [
     {
-      "data": "02/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 5 Pulseiras Pretas",
-      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
-      "urgente": true
-    },
-    {
       "data": "03/12",
       "plataforma": "Mercado Livre",
       "item": "2x Kit 5 Pulseiras Vermelhas",
-      "status": "Etiqueta fica pronta amanhã (03/12)",
+      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
       "urgente": true
     },
     {
       "data": "04/12",
       "plataforma": "Mercado Livre",
       "item": "1 Pulseira Zé Pilintra Tricolor",
-      "status": "Etiqueta fica pronta em 04/12",
-      "urgente": false
+      "status": "Etiqueta fica pronta amanhã (04/12)",
+      "urgente": true
     }
   ],
   "tarefas": [
     {
-      "id": "t17",
-      "texto": "Hoje até 15h: emitir a DC-e, imprimir a etiqueta e postar na agência o Kit 5 Pretas",
+      "id": "t18",
+      "texto": "Hoje até 15h: emitir a DC-e, imprimir a etiqueta e postar na agência os 2 Kits 5 Vermelhas",
       "prioridade": "alta",
       "icone": "🚚"
     },
@@ -86,7 +79,7 @@
     },
     {
       "id": "t14",
-      "texto": "Separar: 2 Kits 5 Vermelhas (postar 03/12) e 1 Zé Pilintra (04/12)",
+      "texto": "Separar 1 Zé Pilintra Tricolor para postar amanhã (04/12)",
       "prioridade": "media",
       "icone": "📦"
     },
@@ -113,12 +106,6 @@
       "texto": "Responder: escrever 'cordão 1 mm' nos anúncios atuais?",
       "prioridade": "baixa",
       "icone": "✏️"
-    },
-    {
-      "id": "t8",
-      "texto": "Depois de 30/11: subir o preço do Kit 5 no ML",
-      "prioridade": "baixa",
-      "icone": "💲"
     },
     {
       "id": "t9",
