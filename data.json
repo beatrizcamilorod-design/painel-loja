@@ -1,6 +1,6 @@
 {
-  "atualizado": "04/12/2026 08:10",
-  "periodo": "Últimos 7 dias (27/11 a 04/12) – só vendas brutas, reputação e envios atualizados; visitas e conversão são de 24 a 30/11 (métricas do ML não carregaram)",
+  "atualizado": "05/12/2026 08:05",
+  "periodo": "Dados do Mercado Livre de 04/12 (a conta saiu e pede reconhecimento facial para entrar). Shopee atualizada em 05/12.",
   "ml": {
     "vendas_brutas": 307,
     "vendas": 6,
@@ -12,7 +12,7 @@
     "cancelamentos": 0,
     "anuncios": 268,
     "reputacao": "Verde",
-    "alerta_reputacao": "Perto de perder o verde: envios incorretos 10,52% (2 de 19), limite 13%. Poste os 2 pacotes de hoje até 15h.",
+    "alerta_reputacao": "Dado de 04/12: envios incorretos 10,52% (2 de 19), limite 13%. Não deu para conferir hoje porque o ML está deslogado.",
     "envios_incorretos": 10.52,
     "envios_limite": 13,
     "reclamacoes": 0,
@@ -38,29 +38,35 @@
   "shopee": {
     "vendas_brutas": 0,
     "pedidos": 0,
-    "produtos_ativos": 56,
-    "obs": "Sessão da Shopee saiu: é preciso entrar de novo. Dados de 28/11."
+    "produtos_ativos": 82,
+    "obs": "Sem pedidos na lista. 82 produtos ativos em 05/12."
   },
   "envios": [
     {
       "data": "04/12",
       "plataforma": "Mercado Livre",
       "item": "2x Kit 5 Pulseiras Brancas",
-      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
+      "status": "Conferir se foi postado em 04/12 (ML deslogado, não deu para ver)",
       "urgente": true
     },
     {
       "data": "04/12",
       "plataforma": "Mercado Livre",
       "item": "1 Pulseira Zé Pilintra Tricolor",
-      "status": "Emitir a DC-e, imprimir a etiqueta e postar na agência até 15h de hoje",
+      "status": "Conferir se foi postado em 04/12 (ML deslogado, não deu para ver)",
       "urgente": true
     }
   ],
   "tarefas": [
     {
-      "id": "t19",
-      "texto": "Hoje até 15h: emitir a DC-e, imprimir as etiquetas e postar na agência 2 Kits 5 Brancas + 1 Zé Pilintra Tricolor",
+      "id": "t20",
+      "texto": "Entrar de novo no Mercado Livre (a conta saiu depois da troca de senha e pede reconhecimento facial)",
+      "prioridade": "alta",
+      "icone": "✅"
+    },
+    {
+      "id": "t21",
+      "texto": "Conferir se os pacotes de 04/12 (2 Kits 5 Brancas + 1 Zé Pilintra Tricolor) foram postados",
       "prioridade": "alta",
       "icone": "🚚"
     },
@@ -75,12 +81,6 @@
       "id": "t16",
       "texto": "Conferir se os vídeos dos 10 kits novos (brancas e vermelhas+brancas) já aparecem no ML",
       "prioridade": "baixa",
-      "icone": "✅"
-    },
-    {
-      "id": "t15",
-      "texto": "Entrar de novo na Central do Vendedor da Shopee (a sessão saiu)",
-      "prioridade": "media",
       "icone": "✅"
     },
     {
