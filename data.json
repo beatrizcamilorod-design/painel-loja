@@ -1,74 +1,125 @@
 {
-  "atualizado": "05/12/2026 08:05",
-  "periodo": "Dados do Mercado Livre de 04/12 (a conta saiu e pede reconhecimento facial para entrar). Shopee atualizada em 05/12.",
+  "atualizado": "06/12/2026 21:50",
+  "periodo": "Últimos 7 dias (29/11 a 06/12). Vendas brutas do Resumo do ML; vendas e unidades contadas na lista de vendas (30/11 a 06/12). Visitas e conversão não carregaram na página de Métricas hoje.",
   "ml": {
-    "vendas_brutas": 307,
-    "vendas": 6,
-    "unidades": 9,
-    "visitas": 250,
-    "visitas_ant": 124,
-    "conversao": 2.4,
-    "intencao": 8,
+    "vendas_brutas": 660,
+    "vendas": 12,
+    "unidades": 22,
+    "visitas": "—",
+    "visitas_ant": "—",
+    "conversao": "—",
+    "intencao": "—",
     "cancelamentos": 0,
-    "anuncios": 268,
+    "anuncios": 196,
     "reputacao": "Verde",
-    "alerta_reputacao": "Dado de 04/12: envios incorretos 10,52% (2 de 19), limite 13%. Não deu para conferir hoje porque o ML está deslogado.",
-    "envios_incorretos": 10.52,
+    "alerta_reputacao": "O ML avisa que você está perto de perder a cor verde: envios incorretos 7,14% (2 de 28 vendas com envio), limite 13%. Despache tudo no prazo.",
+    "envios_incorretos": 7.14,
     "envios_limite": 13,
     "reclamacoes": 0,
     "reclamacoes_limite": 2,
     "canceladas": 0,
     "canceladas_limite": 2.5,
-    "top": [
-      {
-        "nome": "Kit 5 Pulseiras Vermelhas",
-        "vendas": 1,
-        "valor": 34,
-        "conversao": 12.5
-      },
-      {
-        "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
-        "vendas": 1,
-        "valor": 33,
-        "conversao": 50
-      }
-    ],
-    "anuncios_pulseira": 121
+    "top": [],
+    "anuncios_pulseira": 128
   },
   "shopee": {
     "vendas_brutas": 0,
     "pedidos": 0,
-    "produtos_ativos": 82,
-    "obs": "Sem pedidos na lista. 82 produtos ativos em 05/12."
+    "produtos_ativos": 191,
+    "obs": "Sem pedidos na lista. 191 produtos ativos em 06/12."
   },
   "envios": [
     {
-      "data": "04/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "2x Kit 5 Pulseiras Brancas",
-      "status": "Conferir se foi postado em 04/12 (ML deslogado, não deu para ver)",
+      "item": "Kit 50 Pulseiras Vermelhas",
+      "status": "Etiqueta pronta: postar na agência até 07/12 às 15h",
+      "urgente": true
+    },
+    {
+      "data": "03/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 5 Pulseiras Pretas (2 un.)",
+      "status": "Emitir DC-e para liberar a etiqueta",
       "urgente": true
     },
     {
       "data": "04/12",
       "plataforma": "Mercado Livre",
-      "item": "1 Pulseira Zé Pilintra Tricolor",
-      "status": "Conferir se foi postado em 04/12 (ML deslogado, não deu para ver)",
+      "item": "Kit 4 Pulseiras (2 pretas e 2 brancas)",
+      "status": "Emitir DC-e para liberar a etiqueta",
       "urgente": true
+    },
+    {
+      "data": "05/12",
+      "plataforma": "Mercado Livre",
+      "item": "Pacote de 2 produtos",
+      "status": "Emitir DC-e para liberar a etiqueta",
+      "urgente": true
+    },
+    {
+      "data": "05/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 10 Pulseiras (vermelha, preta e branca)",
+      "status": "Emitir DC-e para liberar a etiqueta",
+      "urgente": true
+    },
+    {
+      "data": "05/12",
+      "plataforma": "Mercado Livre",
+      "item": "Dragão Articulado",
+      "status": "Emitir DC-e para liberar a etiqueta",
+      "urgente": true
+    },
+    {
+      "data": "06/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 5 Pulseiras Pretas (2 un.)",
+      "status": "Emitir DC-e para liberar a etiqueta",
+      "urgente": true
+    },
+    {
+      "data": "06/12",
+      "plataforma": "Mercado Livre",
+      "item": "Mini Jesus Sentado (2 un.)",
+      "status": "Emitir DC-e para liberar a etiqueta",
+      "urgente": true
+    },
+    {
+      "data": "08/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 12 Pulseiras Vermelhas",
+      "status": "Etiqueta sai em 08/12",
+      "urgente": false
+    },
+    {
+      "data": "08/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 12 Pulseiras (vermelha, preta e branca)",
+      "status": "Etiqueta sai em 08/12",
+      "urgente": false
     }
   ],
   "tarefas": [
     {
-      "id": "t20",
-      "texto": "Entrar de novo no Mercado Livre (a conta saiu depois da troca de senha e pede reconhecimento facial)",
+      "id": "t22",
+      "texto": "Postar o Kit 50 Vermelhas na agência até amanhã (07/12) às 15h — etiqueta já pronta",
       "prioridade": "alta",
-      "icone": "✅"
+      "icone": "🚚",
+      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
-      "id": "t21",
-      "texto": "Conferir se os pacotes de 04/12 (2 Kits 5 Brancas + 1 Zé Pilintra Tricolor) foram postados",
+      "id": "t23",
+      "texto": "Emitir a DC-e (Declaração de Conteúdo) de 7 vendas para liberar as etiquetas (a mais antiga é de 03/12)",
       "prioridade": "alta",
-      "icone": "🚚"
+      "icone": "🖨️",
+      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
+    },
+    {
+      "id": "t24",
+      "texto": "Separar Kit 12 Vermelhas e Kit 12 vermelha/preta/branca: etiqueta sai em 08/12",
+      "prioridade": "media",
+      "icone": "📦"
     },
     {
       "id": "t2",
