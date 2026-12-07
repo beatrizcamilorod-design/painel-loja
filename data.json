@@ -1,124 +1,205 @@
 {
-  "atualizado": "06/12/2026 21:50",
-  "periodo": "Últimos 7 dias (29/11 a 06/12). Vendas brutas do Resumo do ML; vendas e unidades contadas na lista de vendas (30/11 a 06/12). Visitas e conversão não carregaram na página de Métricas hoje.",
+  "atualizado": "07/12/2026 08:20",
+  "periodo": "Últimos 7 dias (30/11 a 07/12). Vendas brutas do Resumo do ML; vendas e unidades contadas na lista de vendas. Visitas e conversão: soma das visitas de cada anúncio ativo, porque a página de Métricas deu erro.",
   "ml": {
-    "vendas_brutas": 660,
-    "vendas": 12,
-    "unidades": 22,
-    "visitas": "—",
-    "visitas_ant": "—",
-    "conversao": "—",
+    "vendas_brutas": 622,
+    "vendas": 13,
+    "unidades": 23,
+    "visitas": 457,
+    "visitas_ant": 119,
+    "conversao": 2.8,
     "intencao": "—",
     "cancelamentos": 0,
-    "anuncios": 196,
+    "anuncios": 204,
     "reputacao": "Verde",
-    "alerta_reputacao": "O ML avisa que você está perto de perder a cor verde: envios incorretos 7,14% (2 de 28 vendas com envio), limite 13%. Despache tudo no prazo.",
-    "envios_incorretos": 7.14,
+    "alerta_reputacao": "",
+    "envios_incorretos": 6.66,
     "envios_limite": 13,
     "reclamacoes": 0,
     "reclamacoes_limite": 2,
     "canceladas": 0,
     "canceladas_limite": 2.5,
-    "top": [],
+    "top": [
+      {
+        "nome": "Kit 50 Pulseiras Vermelhas",
+        "vendas": 1,
+        "valor": 169.9,
+        "conversao": 25.0
+      },
+      {
+        "nome": "Kit 5 Pulseiras Brancas",
+        "vendas": 2,
+        "valor": 151.2,
+        "conversao": 5.6
+      },
+      {
+        "nome": "Kit 5 Pulseiras Pretas",
+        "vendas": 2,
+        "valor": 74.46,
+        "conversao": 3.6
+      },
+      {
+        "nome": "Pacote de 2 produtos",
+        "vendas": 1,
+        "valor": 39.8,
+        "conversao": "—"
+      },
+      {
+        "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
+        "vendas": 1,
+        "valor": 38.9,
+        "conversao": 3.7
+      },
+      {
+        "nome": "Kit 12 Pulseiras Vermelhas",
+        "vendas": 1,
+        "valor": 32.9,
+        "conversao": 33.3
+      },
+      {
+        "nome": "Kit 10 Pulseiras (vermelha, preta e branca)",
+        "vendas": 1,
+        "valor": 29.9,
+        "conversao": 16.7
+      },
+      {
+        "nome": "Dragão Articulado",
+        "vendas": 1,
+        "valor": 26.5,
+        "conversao": 10.0
+      },
+      {
+        "nome": "Mini Jesus Sentado (2 un.)",
+        "vendas": 1,
+        "valor": 23.46,
+        "conversao": "—"
+      },
+      {
+        "nome": "Kit 4 Pulseiras (2 pretas e 2 brancas)",
+        "vendas": 1,
+        "valor": 19.9,
+        "conversao": 33.3
+      },
+      {
+        "nome": "Pulseira Zé Pilintra",
+        "vendas": 1,
+        "valor": 14.24,
+        "conversao": 8.3
+      }
+    ],
     "anuncios_pulseira": 128
   },
   "shopee": {
     "vendas_brutas": 0,
     "pedidos": 0,
-    "produtos_ativos": 191,
-    "obs": "Sem pedidos na lista. 191 produtos ativos em 06/12."
+    "produtos_ativos": 358,
+    "obs": "Sem pedidos. 358 produtos ativos em 07/12 (eram 191 em 06/12); 1 com violação e 5 não publicados."
   },
   "envios": [
     {
       "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 50 Pulseiras Vermelhas",
-      "status": "Etiqueta pronta: postar na agência até 07/12 às 15h",
+      "item": "Kit 50 Pulseiras Vermelhas · imprimir etiqueta e postar até 15h",
+      "status": "Etiqueta pronta para imprimir: postar na agência hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "03/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 5 Pulseiras Pretas (2 un.)",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Dragão Articulado · etiqueta impressa, postar até 15h",
+      "status": "Etiqueta impressa: postar na agência hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "04/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 4 Pulseiras (2 pretas e 2 brancas)",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Kit 4 Pulseiras (2 pretas e 2 brancas) · etiqueta impressa, postar até 15h",
+      "status": "Etiqueta impressa: postar na agência hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "05/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Pacote de 2 produtos",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Kit 5 Pulseiras Pretas (2 un., venda de 03/12) · falta DC-e",
+      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "05/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 10 Pulseiras (vermelha, preta e branca)",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Pacote de 2 produtos (venda de 05/12) · falta DC-e",
+      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "05/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Dragão Articulado",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Kit 10 Pulseiras vermelha/preta/branca (venda de 05/12) · falta DC-e",
+      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "06/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 5 Pulseiras Pretas (2 un.)",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Kit 5 Pulseiras Pretas (2 un., venda de 06/12) · falta DC-e",
+      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
-      "data": "06/12",
+      "data": "07/12",
       "plataforma": "Mercado Livre",
-      "item": "Mini Jesus Sentado (2 un.)",
-      "status": "Emitir DC-e para liberar a etiqueta",
+      "item": "Mini Jesus Sentado (2 un., venda de 06/12) · falta DC-e",
+      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
       "data": "08/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras Vermelhas",
+      "item": "Kit 12 Pulseiras Vermelhas · etiqueta sai amanhã",
       "status": "Etiqueta sai em 08/12",
-      "urgente": false
+      "urgente": true
     },
     {
       "data": "08/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras (vermelha, preta e branca)",
+      "item": "Kit 12 Pulseiras vermelha/preta/branca · etiqueta sai amanhã",
       "status": "Etiqueta sai em 08/12",
-      "urgente": false
+      "urgente": true
+    },
+    {
+      "data": "08/12",
+      "plataforma": "Mercado Livre",
+      "item": "Pulseira Zé Pilintra (venda nova) · etiqueta sai amanhã",
+      "status": "Etiqueta sai em 08/12",
+      "urgente": true
     }
   ],
   "tarefas": [
     {
       "id": "t22",
-      "texto": "Postar o Kit 50 Vermelhas na agência até amanhã (07/12) às 15h — etiqueta já pronta",
+      "texto": "Imprimir a etiqueta do Kit 50 Vermelhas (R$ 169,90) e postar hoje (07/12) até as 15h",
       "prioridade": "alta",
       "icone": "🚚",
       "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
       "id": "t23",
-      "texto": "Emitir a DC-e (Declaração de Conteúdo) de 7 vendas para liberar as etiquetas (a mais antiga é de 03/12)",
+      "texto": "Emitir a DC-e (Declaração de Conteúdo) das 5 vendas que faltam e imprimir as etiquetas (a mais antiga é de 03/12)",
       "prioridade": "alta",
       "icone": "🖨️",
       "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
+      "id": "t25",
+      "texto": "Levar os 8 pacotes à agência do ML hoje até as 15h (Dragão e Kit 4 já têm etiqueta impressa)",
+      "prioridade": "alta",
+      "icone": "🚚",
+      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
+    },
+    {
       "id": "t24",
-      "texto": "Separar Kit 12 Vermelhas e Kit 12 vermelha/preta/branca: etiqueta sai em 08/12",
-      "prioridade": "media",
+      "texto": "Separar para amanhã (08/12): Kit 12 Vermelhas, Kit 12 vermelha/preta/branca e 1 Zé Pilintra (venda nova)",
+      "prioridade": "alta",
       "icone": "📦"
     },
     {
@@ -136,7 +217,7 @@
     },
     {
       "id": "t5",
-      "texto": "Conferir a devolução antiga (Kit 2 Zé Pilintra, pedido de 10/07)",
+      "texto": "Conferir a devolução antiga (Kit 2 Zé Pilintra, pedido de 10/07): no ML ainda aparece 'Em devolução'",
       "prioridade": "media",
       "icone": "↩️"
     },
