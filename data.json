@@ -1,19 +1,19 @@
 {
-  "atualizado": "08/12/2026 08:24",
-  "periodo": "Últimos 7 dias (01/12 a 08/12). Vendas brutas do Resumo do ML; vendas e unidades contadas na lista de vendas. Visitas e conversão: soma das visitas de cada anúncio ativo, porque a página de Métricas deu erro.",
+  "atualizado": "09/12/2026 08:00",
+  "periodo": "Últimos 7 dias (02/12 a 09/12), pela página de Métricas do ML. Total de anúncios ativos e de pulseira repetem o valor de 08/12, porque a lista de anúncios do ML deu erro hoje.",
   "ml": {
-    "vendas_brutas": 928,
-    "vendas": 21,
-    "unidades": 38,
-    "visitas": 575,
-    "visitas_ant": 156,
-    "conversao": 3.7,
-    "intencao": "—",
+    "vendas_brutas": 1171,
+    "vendas": 32,
+    "unidades": 49,
+    "visitas": 998,
+    "visitas_ant": 318,
+    "conversao": 3.2,
+    "intencao": "51 (R$ 1.114)",
     "cancelamentos": 0,
     "anuncios": 236,
     "reputacao": "Verde",
     "alerta_reputacao": "",
-    "envios_incorretos": 5.12,
+    "envios_incorretos": 4.08,
     "envios_limite": 13,
     "reclamacoes": 0,
     "reclamacoes_limite": 2,
@@ -21,227 +21,213 @@
     "canceladas_limite": 2.5,
     "top": [
       {
-        "nome": "Mini Presépio Sagrada Família 6 cm (10 un.)",
+        "nome": "Mini Presépio Sagrada Família 6 cm bege",
         "vendas": 1,
-        "valor": 171.4,
-        "conversao": 14.3
+        "valor": 171,
+        "conversao": 11.1
       },
       {
         "nome": "Kit 50 Pulseiras Vermelhas",
         "vendas": 1,
-        "valor": 169.9,
+        "valor": 170,
         "conversao": 25.0
+      },
+      {
+        "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
+        "vendas": 2,
+        "valor": 78,
+        "conversao": 4.3
       },
       {
         "nome": "Kit 5 Pulseiras Pretas",
         "vendas": 2,
-        "valor": 74.46,
-        "conversao": 3.9
+        "valor": 74,
+        "conversao": 4.5
       },
       {
-        "nome": "Kit 7 Cortadores de Biscoito de Natal",
+        "nome": "Mini Jesus Sentado",
         "vendas": 2,
-        "valor": 59.8,
-        "conversao": "—"
+        "valor": 59,
+        "conversao": 10.0
       },
       {
-        "nome": "Mini Jesus Sentado (5 un.)",
+        "nome": "Dragão Articulado",
         "vendas": 2,
-        "valor": 58.65,
-        "conversao": "—"
+        "valor": 51,
+        "conversao": 3.2
       },
       {
-        "nome": "Dragão Chinês Cristal Articulado (2 un.)",
+        "nome": "Dragão Chinês Cristal Articulado",
         "vendas": 1,
-        "valor": 50.34,
+        "valor": 50,
         "conversao": 20.0
-      },
-      {
-        "nome": "Pacote de 2 produtos",
-        "vendas": 1,
-        "valor": 39.8,
-        "conversao": "—"
-      },
-      {
-        "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
-        "vendas": 1,
-        "valor": 38.9,
-        "conversao": 2.7
       },
       {
         "nome": "Kit 5 Pulseiras Brancas",
         "vendas": 1,
-        "valor": 37.8,
-        "conversao": 2.9
+        "valor": 38,
+        "conversao": 2.8
       },
       {
-        "nome": "Kit 10 Pulseiras Vermelhas",
+        "nome": "Placa Porcionadora 15 g 27 furos",
         "vendas": 1,
-        "valor": 33.9,
-        "conversao": 33.3
+        "valor": 37,
+        "conversao": 12.5
       },
       {
-        "nome": "Kit 12 Pulseiras Vermelhas",
-        "vendas": 1,
-        "valor": 32.9,
-        "conversao": 33.3
+        "nome": "Kit 5 Pulseiras Vermelhas",
+        "vendas": 2,
+        "valor": 36,
+        "conversao": 4.3
       },
       {
-        "nome": "Kit 10 Pulseiras (vermelha, preta e branca)",
+        "nome": "Mini Presépio Sagrada Família 6 cm colorido",
         "vendas": 1,
-        "valor": 29.9,
-        "conversao": 16.7
-      },
-      {
-        "nome": "Dragão Articulado",
-        "vendas": 1,
-        "valor": 26.5,
-        "conversao": 7.1
-      },
-      {
-        "nome": "Dragão Articulado 3D",
-        "vendas": 1,
-        "valor": 25.17,
-        "conversao": 2.6
-      },
-      {
-        "nome": "Letreiro 2027 Ano Novo (20 cm)",
-        "vendas": 1,
-        "valor": 23.65,
-        "conversao": "—"
-      },
-      {
-        "nome": "Kit 4 Pulseiras (2 pretas e 2 brancas)",
-        "vendas": 1,
-        "valor": 19.9,
-        "conversao": 33.3
-      },
-      {
-        "nome": "Kit 4 Pulseiras (2 vermelhas e 2 brancas)",
-        "vendas": 1,
-        "valor": 19.9,
-        "conversao": 50.0
-      },
-      {
-        "nome": "Pulseira Zé Pilintra",
-        "vendas": 1,
-        "valor": 14.24,
-        "conversao": 3.4
+        "valor": 34,
+        "conversao": 1.3
       }
     ],
     "anuncios_pulseira": 147
   },
   "shopee": {
-    "vendas_brutas": 0,
-    "pedidos": 0,
-    "produtos_ativos": 373,
-    "obs": "Sem pedidos. 373 produtos ativos em 08/12 (eram 358 em 07/12); 2 com violação e 5 não publicados."
+    "vendas_brutas": 109.82,
+    "pedidos": 4,
+    "produtos_ativos": 385,
+    "obs": "4 pedidos A Enviar (R$ 109,82): Dragão Chinês 3D (organizar envio até 10/12) e 3 Kits 8 Cortadores de Natal (etiqueta pronta, aguardando postagem). 385 produtos ativos (eram 373); 2 com violação e 6 não publicados."
   },
   "envios": [
     {
-      "data": "08/12",
+      "data": "09/12",
       "plataforma": "Mercado Livre",
-      "item": "Mini Presépio Sagrada Família 6 cm bege (10 un.) · etiqueta impressa, postar até 15h",
+      "item": "Pulseira 7 Nós Bebê preta",
       "status": "Etiqueta impressa: postar na agência hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Dragão Chinês Cristal Articulado (2 un.) · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 10 Pulseiras Vermelhas · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Dragão Articulado 3D · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 7 Cortadores de Biscoito de Natal (vermelho) · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 4 Pulseiras (2 vermelhas e 2 brancas) · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Pulseira Zé Pilintra · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras vermelha/preta/branca · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
-      "urgente": true
-    },
-    {
-      "data": "08/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras Vermelhas (venda de 04/12) · falta DC-e",
-      "status": "Emitir DC-e, imprimir a etiqueta e postar hoje até as 15h",
       "urgente": true
     },
     {
       "data": "09/12",
       "plataforma": "Mercado Livre",
-      "item": "Kit 7 Cortadores de Biscoito de Natal (branco) · etiqueta sai amanhã",
-      "status": "Etiqueta sai em 09/12",
+      "item": "Kit 2 Pulseiras Pretas",
+      "status": "Etiqueta impressa: postar na agência hoje até as 15h",
+      "urgente": true
+    },
+    {
+      "data": "09/12",
+      "plataforma": "Mercado Livre",
+      "item": "Mini Presépio 6 cm colorido (2 un.)",
+      "status": "Etiqueta impressa: postar na agência hoje até as 15h",
+      "urgente": true
+    },
+    {
+      "data": "09/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 7 Cortadores de Biscoito de Natal (branco)",
+      "status": "Etiqueta impressa: postar na agência hoje até as 15h",
+      "urgente": true
+    },
+    {
+      "data": "09/12",
+      "plataforma": "Shopee",
+      "item": "Kit 8 Cortadores de Natal (3 pedidos)",
+      "status": "Etiqueta pronta: aguardando postagem",
+      "urgente": true
+    },
+    {
+      "data": "10/12",
+      "plataforma": "Shopee",
+      "item": "Dragão Chinês Articulado 3D Cristal",
+      "status": "Organizar o envio até 10/12",
       "urgente": true
     },
     {
       "data": "10/12",
       "plataforma": "Mercado Livre",
-      "item": "Letreiro 2027 Ano Novo 20 cm · etiqueta sai em 10/12",
-      "status": "Etiqueta sai em 10/12",
+      "item": "Letreiro Feliz Ano Novo 3D 14 cm branco",
+      "status": "Etiqueta sai amanhã",
+      "urgente": true
+    },
+    {
+      "data": "10/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 5 Pulseiras Vermelhas",
+      "status": "Etiqueta sai amanhã",
+      "urgente": true
+    },
+    {
+      "data": "10/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 3 Pulseiras (2 vermelhas e 1 preta)",
+      "status": "Etiqueta sai amanhã",
+      "urgente": true
+    },
+    {
+      "data": "10/12",
+      "plataforma": "Mercado Livre",
+      "item": "Letreiro 2027 Ano Novo 20 cm",
+      "status": "Etiqueta sai amanhã",
+      "urgente": true
+    },
+    {
+      "data": "11/12",
+      "plataforma": "Mercado Livre",
+      "item": "Porta-canetas Coluna Vertebral 3D branco",
+      "status": "Etiqueta sai em 11/12",
       "urgente": false
     },
     {
       "data": "11/12",
       "plataforma": "Mercado Livre",
-      "item": "Mini Jesus Sentado (3 un.) · etiqueta sai em 11/12",
+      "item": "Mini Jesus Sentado (3 un.)",
       "status": "Etiqueta sai em 11/12",
+      "urgente": false
+    },
+    {
+      "data": "14/12",
+      "plataforma": "Mercado Livre",
+      "item": "Kit 12 Pulseiras (vermelha, preta e branca)",
+      "status": "Etiqueta sai em 14/12",
+      "urgente": false
+    },
+    {
+      "data": "14/12",
+      "plataforma": "Mercado Livre",
+      "item": "Placa Porcionadora 15 g 27 furos",
+      "status": "Etiqueta sai em 14/12",
+      "urgente": false
+    },
+    {
+      "data": "18/12",
+      "plataforma": "Mercado Livre",
+      "item": "Dragão Articulado",
+      "status": "Etiqueta sai em 18/12",
       "urgente": false
     }
   ],
   "tarefas": [
     {
-      "id": "t26",
-      "texto": "Emitir a DC-e (Declaração de Conteúdo) das 8 vendas de hoje e imprimir as etiquetas (a mais antiga é de 04/12)",
-      "prioridade": "alta",
-      "icone": "🖨️",
-      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
-    },
-    {
-      "id": "t27",
-      "texto": "Levar os 9 pacotes à agência do ML hoje (08/12) até as 15h (o Mini Presépio já tem etiqueta impressa)",
+      "id": "t29",
+      "texto": "Levar os 4 pacotes do ML à agência hoje (09/12) até as 15h: pulseira bebê preta, Kit 2 pretas, Mini Presépio colorido e Kit 7 Cortadores branco",
       "prioridade": "alta",
       "icone": "🚚",
       "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
-      "id": "t28",
-      "texto": "Separar para os próximos dias: Kit 7 Cortadores branco (etiqueta sai 09/12), Letreiro 2027 (10/12) e 3 Mini Jesus (11/12)",
+      "id": "t30",
+      "texto": "Shopee: postar os 3 Kits 8 Cortadores de Natal (etiquetas prontas) e organizar o envio do Dragão 3D até 10/12",
+      "prioridade": "alta",
+      "icone": "🚚",
+      "link": "https://seller.shopee.com.br/portal/sale/order"
+    },
+    {
+      "id": "t31",
+      "texto": "Separar para amanhã (10/12): Letreiro Feliz Ano Novo, Kit 5 Vermelhas, Kit 3 Pulseiras e Letreiro 2027",
       "prioridade": "media",
+      "icone": "📦",
+      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
+    },
+    {
+      "id": "t32",
+      "texto": "Separar para os próximos dias: Porta-canetas e 3 Mini Jesus (11/12), Kit 12 Pulseiras e Placa Porcionadora (14/12), Dragão (18/12)",
+      "prioridade": "baixa",
       "icone": "📦"
     },
     {
