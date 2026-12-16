@@ -1,6 +1,6 @@
 {
-  "atualizado": "15/12/2026 08:10",
-  "periodo": "Últimos 7 dias (08/12 a 15/12), pela página de Métricas do ML. Shopee: pedidos de 09/12 a 15/12.",
+  "atualizado": "16/12/2026 08:10",
+  "periodo": "ML: números de 15/12 (08/12 a 15/12), não atualizados hoje porque a conta saiu do login. Shopee: pedidos de 10/12 a 16/12.",
   "ml": {
     "vendas_brutas": 2398,
     "vendas": 65,
@@ -96,172 +96,74 @@
     "anuncios_pulseira": 167
   },
   "shopee": {
-    "vendas_brutas": 664.31,
-    "pedidos": 28,
+    "vendas_brutas": 564.33,
+    "pedidos": 23,
     "produtos_ativos": 406,
-    "obs": "Pedidos de 09/12 a 15/12, pelo valor pago pelos compradores: 10 a enviar e 18 já enviados ou entregues."
+    "obs": "Pedidos de 10/12 a 16/12, pelo valor pago pelos compradores: 8 a enviar e 15 já enviados ou entregues."
   },
   "envios": [
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 12 Pulseiras Vermelhas",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 50 Pulseiras Vermelhas",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Dragão Articulado (3 pedidos: 2 un., 1 un. e 1 un.)",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 3 Pulseiras (vermelha, preta e branca)",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 8 Pulseiras Brancas (1 un.)",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 4 Pulseiras (2 vermelhas e 2 brancas)",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Letreiro 2027 Ano Novo 15 cm",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Letreiro 2027 Ano Novo 20 cm",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Pacote de 2 produtos (Kit 20 Pulseiras + Kit Mãe e Bebê)",
-      "status": "Etiqueta impressa; postar na agência até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Kit 8 Pulseiras Brancas (5 un.)",
-      "status": "Falta emitir a declaração de conteúdo (DC-e) e imprimir a etiqueta; postar até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Mini Jesus Sentado (3 pedidos: 20 un., 2 un. e 2 un.)",
-      "status": "Falta emitir a declaração de conteúdo (DC-e) e imprimir a etiqueta; postar até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Mercado Livre",
-      "item": "Presépio Miniatura 6 cm colorido (2 pedidos de 1 un.)",
-      "status": "Falta emitir a declaração de conteúdo (DC-e) e imprimir a etiqueta; postar até 15:00 de 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Shopee",
-      "item": "Mini Jesus Sentado (8 un.)",
-      "status": "Enviar até 15/12",
-      "urgente": true
-    },
-    {
-      "data": "15/12",
-      "plataforma": "Shopee",
-      "item": "Kit 8 Cortadores de Natal (2 pedidos de 1 un.)",
-      "status": "Enviar até 15/12",
-      "urgente": true
-    },
-    {
-      "data": "16/12",
-      "plataforma": "Shopee",
-      "item": "Mini Grinch Papai Noel (2 pedidos de 1 un.)",
-      "status": "Enviar até 16/12",
-      "urgente": true
-    },
     {
       "data": "16/12",
       "plataforma": "Mercado Livre",
       "item": "Presépio Mini 6 cm colorido",
-      "status": "Etiqueta sai em 16/12",
+      "status": "Etiqueta sai em 16/12 (não conferido hoje: ML sem login)",
       "urgente": true
     },
     {
       "data": "16/12",
       "plataforma": "Mercado Livre",
       "item": "Suporte Parede TP-Link Deco (3 un.)",
-      "status": "Etiqueta sai em 16/12",
+      "status": "Etiqueta sai em 16/12 (não conferido hoje: ML sem login)",
       "urgente": true
     },
     {
       "data": "16/12",
       "plataforma": "Mercado Livre",
       "item": "Mini Jesus Sentado (2 pedidos: 3 un. e 2 un.)",
-      "status": "Etiqueta sai em 16/12",
+      "status": "Etiqueta sai em 16/12 (não conferido hoje: ML sem login)",
       "urgente": true
     },
     {
-      "data": "17/12",
+      "data": "16/12",
       "plataforma": "Shopee",
-      "item": "Kit 8 Cortadores de Natal (5 pedidos, 6 un.)",
-      "status": "Em processamento; etiqueta liberada a partir de 15/12",
-      "urgente": false
+      "item": "Mini Grinch Papai Noel (2 pedidos de 1 un.)",
+      "status": "Etiqueta pronta; postar hoje (16/12)",
+      "urgente": true
     },
     {
       "data": "17/12",
       "plataforma": "Mercado Livre",
       "item": "Kit 4 Pulseiras (2 vermelhas e 2 brancas)",
       "status": "Etiqueta sai em 17/12",
-      "urgente": false
+      "urgente": true
     },
     {
       "data": "17/12",
       "plataforma": "Mercado Livre",
       "item": "Kit Família 3 Pulseiras Vermelhas",
       "status": "Etiqueta sai em 17/12",
-      "urgente": false
+      "urgente": true
     },
     {
       "data": "17/12",
       "plataforma": "Mercado Livre",
       "item": "Letreiro 2027 Ano Novo 20 cm",
       "status": "Etiqueta sai em 17/12",
-      "urgente": false
+      "urgente": true
     },
     {
       "data": "17/12",
       "plataforma": "Mercado Livre",
       "item": "Dragão Articulado",
       "status": "Etiqueta sai em 17/12",
-      "urgente": false
+      "urgente": true
+    },
+    {
+      "data": "17/12",
+      "plataforma": "Shopee",
+      "item": "Kit 8 Cortadores de Natal (6 pedidos, 7 un.)",
+      "status": "Etiqueta pronta; 5 pedidos até 17/12 e 1 pedido novo de 15/12",
+      "urgente": true
     },
     {
       "data": "18/12",
@@ -308,36 +210,22 @@
   ],
   "tarefas": [
     {
-      "id": "t46",
-      "texto": "ML: emitir a declaração de conteúdo (DC-e) de 6 pacotes de hoje e imprimir as etiquetas: Kit 8 Brancas (5 un.), 3 de Mini Jesus (20, 2 e 2 un.) e 2 Presépios coloridos",
+      "id": "t51",
+      "texto": "Entrar de novo na conta Smart do Mercado Livre no navegador da OpenBot (saiu do login; sem isso o relatório do ML não atualiza)",
       "prioridade": "alta",
-      "icone": "🖨️",
-      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
-    },
-    {
-      "id": "t47",
-      "texto": "Postar os 17 pacotes do ML hoje (15/12), até 15:00: 24 Mini Jesus, 3 Dragões, 2 Presépios, Letreiros 2027 de 15 e 20 cm, Kit 50 e Kit 12 vermelhas, Kit 3, Kit 4, 2 Kits 8 brancas e o pacote Kit 20 + Mãe e Bebê",
-      "prioridade": "alta",
-      "icone": "🚚",
-      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
-    },
-    {
-      "id": "t48",
-      "texto": "Shopee: enviar hoje (15/12) 3 pedidos: 8 Mini Jesus e 2 Kits 8 Cortadores",
-      "prioridade": "alta",
-      "icone": "🚚",
-      "link": "https://seller.shopee.com.br/portal/sale/order"
+      "icone": "✅",
+      "link": "https://www.mercadolivre.com.br"
     },
     {
       "id": "t49",
-      "texto": "Separar para 16/12: ML Presépio colorido, 3 Suportes TP-Link e 5 Mini Jesus; Shopee 2 Mini Grinch",
-      "prioridade": "media",
-      "icone": "📦",
+      "texto": "Postar hoje (16/12): ML Presépio colorido, 3 Suportes TP-Link e 5 Mini Jesus; Shopee 2 Mini Grinch",
+      "prioridade": "alta",
+      "icone": "🚚",
       "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
       "id": "t50",
-      "texto": "Shopee: separar 6 Kits 8 Cortadores (5 pedidos novos; etiqueta liberada hoje)",
+      "texto": "Shopee: separar e postar 7 Kits 8 Cortadores (6 pedidos, etiquetas prontas) até 17/12",
       "prioridade": "media",
       "icone": "📦",
       "link": "https://seller.shopee.com.br/portal/sale/order"
