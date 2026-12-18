@@ -1,21 +1,21 @@
 {
-  "atualizado": "17/12/2026 08:20",
-  "periodo": "ML: últimos 7 dias (até 16/12), comparado com 2 a 9/12. Shopee: pedidos de 11/12 a 17/12.",
+  "atualizado": "18/12/2026 08:08",
+  "periodo": "ML: últimos 7 dias (11/12 até a manhã de 18/12), comparado com 3 a 10/12. Shopee: pedidos de 12/12 a 18/12.",
   "ml": {
-    "vendas_brutas": 2561,
-    "vendas": 68,
-    "unidades": 127,
-    "visitas": 1723,
-    "visitas_ant": 0,
-    "conversao": 4.0,
-    "intencao": "105 (R$ 3.255)",
-    "cancelamentos": 3,
+    "vendas_brutas": 2317,
+    "vendas": 62,
+    "unidades": 117,
+    "visitas": 1701,
+    "visitas_ant": 1310,
+    "conversao": 3.6,
+    "intencao": "99 (R$ 2.964)",
+    "cancelamentos": 4,
     "anuncios": 338,
-    "reputacao": "Verde",
-    "alerta_reputacao": "",
-    "envios_incorretos": 1,
+    "reputacao": "Amarelo",
+    "alerta_reputacao": "Amarela: reclamações em 2,6% (limite 2%)",
+    "envios_incorretos": 4.85,
     "envios_limite": 10,
-    "reclamacoes": 0.89,
+    "reclamacoes": 2.6,
     "reclamacoes_limite": 2,
     "canceladas": 0,
     "canceladas_limite": 1.5,
@@ -24,124 +24,110 @@
         "nome": "Mini Jesus Sentado (Premium)",
         "vendas": 12,
         "valor": 671,
-        "conversao": 7.3
+        "conversao": 6.3
       },
       {
         "nome": "Kit 8 Pulseiras Brancas",
-        "vendas": 4,
-        "valor": 214,
-        "conversao": 50.0
-      },
-      {
-        "nome": "Presépio Miniatura Sagrada Família 6 cm colorido",
-        "vendas": 5,
-        "valor": 171,
-        "conversao": 2.7
+        "vendas": 3,
+        "valor": 188,
+        "conversao": 33.3
       },
       {
         "nome": "Kit 50 Pulseiras Vermelhas",
         "vendas": 1,
         "valor": 170,
-        "conversao": 14.3
+        "conversao": 12.5
       },
       {
         "nome": "Dragão Articulado",
         "vendas": 6,
         "valor": 166,
-        "conversao": 3.9
+        "conversao": 4.3
       },
       {
         "nome": "Kit 12 Pulseiras (vermelha, preta e branca)",
-        "vendas": 4,
-        "valor": 156,
-        "conversao": 7.3
-      },
-      {
-        "nome": "Porta-canetas Coluna Vertebral 3D branco",
-        "vendas": 4,
-        "valor": 118,
-        "conversao": 7.3
+        "vendas": 3,
+        "valor": 117,
+        "conversao": 5.4
       },
       {
         "nome": "Suporte Parede TP-Link Deco",
         "vendas": 1,
         "valor": 75,
-        "conversao": 14.3
+        "conversao": 12.5
       },
       {
         "nome": "Letreiro 2027 Ano Novo 15 cm",
         "vendas": 3,
         "valor": 75,
-        "conversao": 3.9
+        "conversao": 3.5
+      },
+      {
+        "nome": "Mini Jesus Sentado (Clássico)",
+        "vendas": 3,
+        "valor": 74,
+        "conversao": 5.5
+      },
+      {
+        "nome": "Porta-canetas Coluna Vertebral 3D branco",
+        "vendas": 2,
+        "valor": 71,
+        "conversao": 4.5
       },
       {
         "nome": "Letreiro Feliz Ano Novo 3D 14 cm branco",
         "vendas": 3,
         "valor": 62,
-        "conversao": 6.0
+        "conversao": 6.4
       },
       {
         "nome": "Mini Presépio Sagrada Família 6 cm colorido",
         "vendas": 1,
         "valor": 60,
-        "conversao": 6.7
+        "conversao": 7.1
       },
       {
         "nome": "Kit 4 Pulseiras (2 vermelhas e 2 brancas)",
         "vendas": 3,
         "valor": 59,
-        "conversao": 50.0
+        "conversao": 37.5
       }
     ],
     "anuncios_pulseira": 167
   },
   "shopee": {
-    "vendas_brutas": 542.42,
+    "vendas_brutas": 540.98,
     "pedidos": 22,
     "produtos_ativos": 410,
-    "obs": "Pedidos de 11/12 a 17/12, pelo valor pago pelos compradores: 8 a enviar (7 com risco de atraso) e 14 já enviados."
+    "obs": "Pedidos de 12/12 a 18/12, pelo valor pago pelos compradores: 6 a enviar (5 atrasados) e 16 já enviados ou entregues. Mais 1 aguardando pagamento."
   },
   "envios": [
     {
-      "data": "17/12",
+      "data": "18/12",
       "plataforma": "Mercado Livre",
-      "item": "4 pacotes atrasados: Mini Jesus (20 un.), Mini Jesus (3 un.), Suporte TP-Link (3 un.), Escudo Palmeiras preto",
+      "item": "4 pacotes atrasados: Escudo Palmeiras preto (2 dias), pacote de 2 produtos, Letreiro 2027 20 cm, Dragão Articulado",
       "status": "Atrasado; despachar hoje na agência até 15h",
-      "urgente": true
-    },
-    {
-      "data": "17/12",
-      "plataforma": "Mercado Livre",
-      "item": "7 pacotes: Kit 12 Pulseiras, pacote de 2 produtos, Porta-canetas, Kit 4 Pulseiras, Kit Família Vermelha, Letreiro 2027 20 cm, Dragão",
-      "status": "Etiqueta impressa; despachar hoje até 15h",
-      "urgente": true
-    },
-    {
-      "data": "17/12",
-      "plataforma": "Shopee",
-      "item": "Kit 8 Cortadores de Natal (5 pedidos, 6 un.)",
-      "status": "Etiqueta pronta; risco de envio atrasado",
-      "urgente": true
-    },
-    {
-      "data": "17/12",
-      "plataforma": "Shopee",
-      "item": "Mini Grinch Papai Noel (2 pedidos de 14/12)",
-      "status": "Etiqueta pronta; risco de envio atrasado",
-      "urgente": true
-    },
-    {
-      "data": "17/12",
-      "plataforma": "Shopee",
-      "item": "Mini Grinch Papai Noel (pedido novo de 17/12)",
-      "status": "Retirada pelo comprador; etiqueta pronta",
       "urgente": true
     },
     {
       "data": "18/12",
       "plataforma": "Mercado Livre",
-      "item": "8 pacotes: Kit 8 Brancas, Kit 12 Pulseiras, Dragão Marrom, Kit Família Preta, Letreiro 14 cm, Mini Jesus (2 un.), Placa Porcionadora 15 g, Dragão",
-      "status": "Etiqueta sai em 18/12",
+      "item": "9 pacotes: Porta-canetas bege, Kit 8 Brancas, Kit 12 Pulseiras, Dragão Marrom, Kit Família Preta, Letreiro 14 cm, Mini Jesus (2 un.), Placa Porcionadora 15 g, Dragão",
+      "status": "Etiqueta impressa; despachar hoje até 15h",
+      "urgente": true
+    },
+    {
+      "data": "18/12",
+      "plataforma": "Shopee",
+      "item": "Kit 8 Cortadores de Natal (5 pedidos, 6 un.)",
+      "status": "Atrasado; etiqueta pronta",
+      "urgente": true
+    },
+    {
+      "data": "18/12",
+      "plataforma": "Shopee",
+      "item": "Mini Grinch Papai Noel (1 pedido)",
+      "status": "Etiqueta pronta; postar hoje até 20h",
       "urgente": true
     },
     {
@@ -154,32 +140,32 @@
     {
       "data": "23/12",
       "plataforma": "Mercado Livre",
-      "item": "Presépio Mini 6 cm colorido",
+      "item": "Presépio Mini 6 cm colorido, Letreiro Feliz Ano Novo 14 cm e Mini Jesus",
       "status": "Etiqueta sai em 23/12",
       "urgente": false
     }
   ],
   "tarefas": [
     {
-      "id": "t52",
-      "texto": "Postar hoje até 15h no ML: 11 pacotes (4 já atrasados, incluindo 20 Mini Jesus). Não enviar as 3 vendas canceladas",
+      "id": "t54",
+      "texto": "Postar hoje até 15h no ML: 13 pacotes (4 já atrasados)",
       "prioridade": "alta",
       "icone": "🚚",
       "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
     },
     {
-      "id": "t50",
-      "texto": "Shopee: postar hoje 5 pedidos de Kit 8 Cortadores e 3 Mini Grinch (etiquetas prontas, risco de atraso)",
+      "id": "t55",
+      "texto": "Shopee: postar hoje até 20h 5 pedidos de Kit 8 Cortadores (atrasados) e 1 Mini Grinch",
       "prioridade": "alta",
       "icone": "🚚",
       "link": "https://seller.shopee.com.br/portal/sale/order"
     },
     {
-      "id": "t53",
-      "texto": "Separar os 8 pacotes do ML que saem amanhã (18/12)",
-      "prioridade": "media",
-      "icone": "📦",
-      "link": "https://www.mercadolivre.com.br/vendas/omni/lista"
+      "id": "t56",
+      "texto": "Responder a reclamação do Kit 50 Pulseiras Vermelhas (arrependimento) até segunda, 21/12",
+      "prioridade": "alta",
+      "icone": "💬",
+      "link": "https://vendedores.mercadolivre.com.br/post-purchase/post-sales?main.filter=problems-to-manage"
     },
     {
       "id": "t2",
